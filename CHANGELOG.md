@@ -1,3 +1,11 @@
+# 2.10.2
+
+
+- [UP] maj github action
+- [UP] maj github action
+
+
+
 # 2.10.1
 
 
