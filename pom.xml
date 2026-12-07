@@ -48,7 +48,7 @@
 		<passay.version>1.6.6</passay.version>
 		<reflections.version>0.10.2</reflections.version>
 		<swagger-models-jakarta.version>2.2.56</swagger-models-jakarta.version>
-		<swagger-annotations-jakarta.version>2.2.54</swagger-annotations-jakarta.version>
+		<swagger-annotations-jakarta.version>2.2.56</swagger-annotations-jakarta.version>
 
 	</properties>
 
