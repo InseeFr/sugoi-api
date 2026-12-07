@@ -1,3 +1,27 @@
+# 2.10.2
+
+
+- [UP] maj github action
+- [UP] maj github action
+
+
+
+# 2.10.1
+
+
+- [FIX] Coquille chemins avec slashes
+
+
+
+# 2.10.0
+
+
+- [FIX] Coquille tag.yml
+- [UP] :arrow_up: Bump org.apache.tomcat.embed:tomcat-embed-core
+- [UP] Spring boot 4
+
+
+
 # 2.9.0
 
 
