@@ -34,7 +34,7 @@
 		<com.unboundid.version>7.0.6</com.unboundid.version>
 		<org.xmlunit.version>2.14.0</org.xmlunit.version>
 		<commons-lang.version>3.22.0</commons-lang.version>
-		<springdoc.version>3.1.1</springdoc.version>
+		<springdoc.version>3.2.1</springdoc.version>
 		<cucumber.version>8.1.0</cucumber.version>
 		<httpclient.version>5.6.4</httpclient.version>
 		<apache.commons.text.version>1.15.0</apache.commons.text.version>
