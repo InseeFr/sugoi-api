@@ -6,6 +6,30 @@
 
 
 
+# 2.10.3
+
+
+- [UP] :arrow_up: Bump com.unboundid:unboundid-ldapsdk from 7.0.6 to 7.0.7
+- [UP] :arrow_up: Bump org.apache.maven.plugins:maven-assembly-plugin
+- [UP] :arrow_up: Bump tomcat.version from 11.0.25 to 11.0.29
+- [UP] :arrow_up: Bump springdoc.version from 3.1.1 to 3.2.1
+- [UP] :arrow_up: Bump org.jacoco:jacoco-maven-plugin
+- [UP] :arrow_up: Bump org.codehaus.mojo:exec-maven-plugin
+- [UP] :arrow_up: Bump cucumber.version from 8.0.4 to 8.1.0
+- [UP] :arrow_up: Bump org.apache.commons:commons-lang3
+- [UP] :arrow_up: Bump io.swagger.core.v3:swagger-annotations-jakarta
+- [UP] :arrow_up: Bump tools.jackson.module:jackson-module-jakarta-xmlbind-annotations
+- [UP] :arrow_up: Bump io.swagger.core.v3:swagger-models-jakarta
+- [UP] :arrow_up: Bump com.squareup.okhttp3:mockwebserver
+- [UP] :arrow_up: Bump com.unboundid:unboundid-ldapsdk from 7.0.5 to 7.0.6
+- [UP] :arrow_up: Bump org.apache.maven.plugins:maven-surefire-plugin
+- [UP] :arrow_up: Bump org.apache.maven.plugins:maven-failsafe-plugin
+- [UP] spotless
+- [UP] maj github action
+- [CI] Increase dependabot limit
+
+
+
 # 2.10.2
 
 
@@ -17,6 +41,7 @@
 # 2.10.1
 
 
+- [FIX] NullPointerException if role claim is missing
 - [FIX] Coquille chemins avec slashes
 
 
@@ -26,6 +51,7 @@
 
 - [FIX] Coquille tag.yml
 - [UP] :arrow_up: Bump org.apache.tomcat.embed:tomcat-embed-core
+- [FIX] réparation swagger
 - [UP] Spring boot 4
 
 
@@ -41,6 +67,8 @@
 # 2.8.5
 
 
+- [FEA] Accept multi auth server for jwt bearer auth
+- [ENH] ✨ store certificate fingerprint without prefix in inseePropriete (#988)
 - [UP] :arrow_up: Bump org.apache.tomcat.embed:tomcat-embed-core
 
 
