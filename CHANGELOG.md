@@ -1,3 +1,11 @@
+# 2.10.4
+
+
+- [CI] Some changelog were ignored
+- [CLEAN] :recycle: Remove v1 endpoints
+
+
+
 # 2.10.2
 
 
