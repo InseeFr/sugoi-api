@@ -34,7 +34,7 @@ jobs:
           git checkout -b release-$VERSION
           mvn -B versions:set -DnewVersion=$VERSION  -DgenerateBackupPoms=false
           echo -e "# $VERSION \n\n" >> changelog.tmp
-          git log --pretty=format:"- %s" `git tag --sort=-committerdate | head -1`...@ | grep -v [REL] >> changelog.tmp
+          git log --pretty=format:"- %s" `git tag --sort=-committerdate | head -1`...@ | grep -vF [REL] >> changelog.tmp
           echo -e "\n\n" >> changelog.tmp
           cat CHANGELOG.md >> changelog.tmp
           mv changelog.tmp CHANGELOG.md
