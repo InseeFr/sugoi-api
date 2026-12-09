@@ -29,7 +29,7 @@
 		<maven.compiler.target>25</maven.compiler.target>
 		<spring-boot.version>4.2.0</spring-boot.version>
 		<project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
-		<tomcat.version>11.0.29</tomcat.version>
+		<tomcat.version>11.0.30</tomcat.version>
 		<commons-io.version>2.22.0</commons-io.version>
 		<com.unboundid.version>7.0.7</com.unboundid.version>
 		<commons-lang.version>3.22.0</commons-lang.version>
