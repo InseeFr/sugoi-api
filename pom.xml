@@ -29,7 +29,7 @@
 		<maven.compiler.target>25</maven.compiler.target>
 		<spring-boot.version>4.2.0</spring-boot.version>
 		<project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
-		<tomcat.version>11.0.29</tomcat.version>
+<!--		<tomcat.version>11.0.29</tomcat.version>-->
 		<commons-io.version>2.22.0</commons-io.version>
 		<com.unboundid.version>7.0.7</com.unboundid.version>
 		<commons-lang.version>3.22.0</commons-lang.version>
@@ -38,7 +38,6 @@
 		<httpclient.version>5.6.4</httpclient.version>
 		<apache.commons.text.version>1.15.0</apache.commons.text.version>
 		<apache.commons.csv.version>1.14.1</apache.commons.csv.version>
-<!--		<wiremock-standalone.version>2.27.2</wiremock-standalone.version>-->
 		<git-commit-id-plugin.version>4.9.10</git-commit-id-plugin.version>
 		<org.ehcache.version>3.12.0</org.ehcache.version>
 		<maven.jar.plugin.version>3.5.1</maven.jar.plugin.version>
@@ -126,6 +125,7 @@
 				<artifactId>sugoi-api-jms-store-provider</artifactId>
 				<version>${project.version}</version>
 			</dependency>
+
 			<dependency>
 				<groupId>fr.insee.sugoi</groupId>
 				<artifactId>sugoi-api-event-webhook</artifactId>
@@ -138,48 +138,16 @@
 			</dependency>
 
 			<dependency>
-				<groupId>org.apache.tomcat</groupId>
-				<artifactId>tomcat-catalina</artifactId>
-				<version>${tomcat.version}</version>
-			</dependency>
-
-			<dependency>
-				<groupId>org.apache.tomcat</groupId>
-				<artifactId>tomcat-jasper</artifactId>
-				<version>${tomcat.version}</version>
-			</dependency>
-
-			<dependency>
 				<groupId>commons-io</groupId>
 				<artifactId>commons-io</artifactId>
 				<version>${commons-io.version}</version>
 			</dependency>
 
-
-			<dependency>
-				<groupId>org.apache.tomcat</groupId>
-				<artifactId>tomcat-util</artifactId>
-				<version>${tomcat.version}</version>
-			</dependency>
-
-			<dependency>
-				<groupId>org.apache.tomcat.embed</groupId>
-				<artifactId>tomcat-embed-core</artifactId>
-				<version>${tomcat.version}</version>
-			</dependency>
-
-
-			<dependency>
-				<groupId>org.apache.tomcat</groupId>
-				<artifactId>tomcat-coyote</artifactId>
-				<version>${tomcat.version}</version>
-			</dependency>
-
-			<dependency>
-				<groupId>org.apache.tomcat</groupId>
-				<artifactId>tomcat-juli</artifactId>
-				<version>${tomcat.version}</version>
-			</dependency>
+<!--			<dependency>-->
+<!--				<groupId>org.apache.tomcat.embed</groupId>-->
+<!--				<artifactId>tomcat-embed-core</artifactId>-->
+<!--				<version>${tomcat.version}</version>-->
+<!--			</dependency>-->
 
 			<dependency>
 				<groupId>io.cucumber</groupId>
