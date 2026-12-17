@@ -33,7 +33,7 @@
 		<commons-io.version>2.22.0</commons-io.version>
 		<com.unboundid.version>7.0.7</com.unboundid.version>
 		<commons-lang.version>3.22.0</commons-lang.version>
-		<springdoc.version>3.2.1</springdoc.version>
+		<springdoc.version>3.3.0</springdoc.version>
 		<cucumber.version>8.1.0</cucumber.version>
 		<httpclient.version>5.6.6</httpclient.version>
 		<apache.commons.text.version>1.15.0</apache.commons.text.version>
