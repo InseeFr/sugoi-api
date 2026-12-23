@@ -1,3 +1,17 @@
+# 2.10.5
+
+
+- [UP] :arrow_up: Bump spring-boot.version from 4.2.0 to 4.2.1
+- [UP] :arrow_up: Bump springdoc.version from 3.2.1 to 3.3.0
+- [UP] :arrow_up: Bump org.apache.httpcomponents.client5:httpclient5
+- [CLEAN] nettoyage pom
+- [UP] :arrow_up: Bump org.apache.httpcomponents.client5:httpclient5
+- [UP] :arrow_up: Bump org.apache.maven.plugins:maven-failsafe-plugin
+- [UP] :arrow_up: Bump org.apache.maven.plugins:maven-surefire-plugin
+- [UP] actions/checkout@v2 -> v7
+
+
+
 # 2.10.4
 
 
