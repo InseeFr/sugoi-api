@@ -4,20 +4,20 @@
 	<modelVersion>4.0.0</modelVersion>
 	<groupId>fr.insee.sugoi</groupId>
 	<artifactId>sugoi-api-parent</artifactId>
-	<version>2.10.0-SNAPSHOT</version>
+	<version>2.11.0-SNAPSHOT</version>
 	<name>sugoi-api-parent</name>
 	<description>User services management</description>
 	<packaging>pom</packaging>
 
 	<properties>
-		<maven-surefire-plugin.version>3.6.0</maven-surefire-plugin.version>
-		<jacoco-maven-plugin.version>0.8.15</jacoco-maven-plugin.version>
+		<maven-surefire-plugin.version>3.7.0</maven-surefire-plugin.version>
+		<jacoco-maven-plugin.version>0.8.16</jacoco-maven-plugin.version>
 		<maven.compiler.plugin.version>3.16.0</maven.compiler.plugin.version>
 		<maven-assembly-plugin.version>3.8.0</maven-assembly-plugin.version>
 		<maven-war-plugin.version>3.5.1</maven-war-plugin.version>
-		<exec-maven-plugin.version>3.6.4</exec-maven-plugin.version>
+		<exec-maven-plugin.version>3.8.0</exec-maven-plugin.version>
 
-		<spotless.version>3.10.3</spotless.version>
+		<spotless.version>3.12.0</spotless.version>
 		<googleJavaFormat.version>1.36.1</googleJavaFormat.version>
 		<!-- JaCoCo thresholds. Increase gradually as you add tests. -->
 		<jacoco.unit-tests.limit.instruction-ratio>0%</jacoco.unit-tests.limit.instruction-ratio>
@@ -27,28 +27,26 @@
 		<java.version>25</java.version>
 		<maven.compiler.source>25</maven.compiler.source>
 		<maven.compiler.target>25</maven.compiler.target>
-		<spring-boot.version>4.1.1</spring-boot.version>
+		<spring-boot.version>4.2.1</spring-boot.version>
 		<project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
-		<tomcat.version>11.0.22</tomcat.version>
+<!--		<tomcat.version>11.0.29</tomcat.version>-->
 		<commons-io.version>2.22.0</commons-io.version>
-		<com.unboundid.version>7.0.5</com.unboundid.version>
-		<org.xmlunit.version>2.14.0</org.xmlunit.version>
-		<commons-lang.version>3.21.0</commons-lang.version>
-		<springdoc.version>3.1.1</springdoc.version>
-		<cucumber.version>8.0.4</cucumber.version>
-		<httpclient.version>5.6.4</httpclient.version>
+		<com.unboundid.version>7.0.7</com.unboundid.version>
+		<commons-lang.version>3.22.0</commons-lang.version>
+		<springdoc.version>3.3.0</springdoc.version>
+		<cucumber.version>8.1.0</cucumber.version>
+		<httpclient.version>5.7</httpclient.version>
 		<apache.commons.text.version>1.15.0</apache.commons.text.version>
 		<apache.commons.csv.version>1.14.1</apache.commons.csv.version>
-<!--		<wiremock-standalone.version>2.27.2</wiremock-standalone.version>-->
 		<git-commit-id-plugin.version>4.9.10</git-commit-id-plugin.version>
 		<org.ehcache.version>3.12.0</org.ehcache.version>
 		<maven.jar.plugin.version>3.5.1</maven.jar.plugin.version>
 		<jakarta.jms-api.version>3.1.0</jakarta.jms-api.version>
-		<jackson-module-jakarta-xmlbind-annotations.version>3.2.3</jackson-module-jakarta-xmlbind-annotations.version>
 		<passay.version>1.6.6</passay.version>
 		<reflections.version>0.10.2</reflections.version>
-		<swagger-models-jakarta.version>2.2.54</swagger-models-jakarta.version>
-		<swagger-annotations-jakarta.version>2.2.54</swagger-annotations-jakarta.version>
+		<swagger-models-jakarta.version>2.2.56</swagger-models-jakarta.version>
+		<swagger-annotations-jakarta.version>2.2.56</swagger-annotations-jakarta.version>
+		<swagger-annotations.version>3.0.0</swagger-annotations.version>
 
 	</properties>
 
@@ -77,12 +75,6 @@
 
 			<dependency>
 				<groupId>fr.insee.sugoi</groupId>
-				<artifactId>sugoi-api-converter</artifactId>
-				<version>${project.version}</version>
-			</dependency>
-
-			<dependency>
-				<groupId>fr.insee.sugoi</groupId>
 				<artifactId>sugoi-api-distribution-full-env</artifactId>
 				<version>${project.version}</version>
 			</dependency>
@@ -98,11 +90,7 @@
 				<artifactId>sugoi-api-rest-commons-services</artifactId>
 				<version>${project.version}</version>
 			</dependency>
-			<dependency>
-				<groupId>fr.insee.sugoi</groupId>
-				<artifactId>sugoi-api-rest-old-services</artifactId>
-				<version>${project.version}</version>
-			</dependency>
+
 			<dependency>
 				<groupId>fr.insee.sugoi</groupId>
 				<artifactId>sugoi-api-ldap-utils</artifactId>
@@ -138,6 +126,7 @@
 				<artifactId>sugoi-api-jms-store-provider</artifactId>
 				<version>${project.version}</version>
 			</dependency>
+
 			<dependency>
 				<groupId>fr.insee.sugoi</groupId>
 				<artifactId>sugoi-api-event-webhook</artifactId>
@@ -150,48 +139,16 @@
 			</dependency>
 
 			<dependency>
-				<groupId>org.apache.tomcat</groupId>
-				<artifactId>tomcat-catalina</artifactId>
-				<version>${tomcat.version}</version>
-			</dependency>
-
-			<dependency>
-				<groupId>org.apache.tomcat</groupId>
-				<artifactId>tomcat-jasper</artifactId>
-				<version>${tomcat.version}</version>
-			</dependency>
-
-			<dependency>
 				<groupId>commons-io</groupId>
 				<artifactId>commons-io</artifactId>
 				<version>${commons-io.version}</version>
 			</dependency>
 
-
-			<dependency>
-				<groupId>org.apache.tomcat</groupId>
-				<artifactId>tomcat-util</artifactId>
-				<version>${tomcat.version}</version>
-			</dependency>
-
-			<dependency>
-				<groupId>org.apache.tomcat.embed</groupId>
-				<artifactId>tomcat-embed-core</artifactId>
-				<version>${tomcat.version}</version>
-			</dependency>
-
-
-			<dependency>
-				<groupId>org.apache.tomcat</groupId>
-				<artifactId>tomcat-coyote</artifactId>
-				<version>${tomcat.version}</version>
-			</dependency>
-
-			<dependency>
-				<groupId>org.apache.tomcat</groupId>
-				<artifactId>tomcat-juli</artifactId>
-				<version>${tomcat.version}</version>
-			</dependency>
+<!--			<dependency>-->
+<!--				<groupId>org.apache.tomcat.embed</groupId>-->
+<!--				<artifactId>tomcat-embed-core</artifactId>-->
+<!--				<version>${tomcat.version}</version>-->
+<!--			</dependency>-->
 
 			<dependency>
 				<groupId>io.cucumber</groupId>
@@ -216,13 +173,6 @@
 				<groupId>io.cucumber</groupId>
 				<artifactId>cucumber-picocontainer</artifactId>
 				<version>${cucumber.version}</version>
-			</dependency>
-
-			<dependency>
-				<groupId>org.xmlunit</groupId>
-				<artifactId>xmlunit-core</artifactId>
-				<version>${org.xmlunit.version}</version>
-				<scope>test</scope>
 			</dependency>
 
 			<dependency>
@@ -296,13 +246,6 @@
 				<version>${jakarta.jms-api.version}</version>
 			</dependency>
 
-			<!-- Source: https://mvnrepository.com/artifact/tools.jackson.module/jackson-module-jakarta-xmlbind-annotations -->
-			<dependency>
-				<groupId>tools.jackson.module</groupId>
-				<artifactId>jackson-module-jakarta-xmlbind-annotations</artifactId>
-				<version>${jackson-module-jakarta-xmlbind-annotations.version}</version>
-			</dependency>
-
 			<dependency>
 				<groupId>io.cucumber</groupId>
 				<artifactId>cucumber-spring</artifactId>
@@ -340,6 +283,13 @@
 				<version>${swagger-annotations-jakarta.version}</version>
 			</dependency>
 
+			<!-- Source: https://mvnrepository.com/artifact/io.swagger.core.v3/swagger-annotations -->
+			<dependency>
+				<groupId>io.swagger.core.v3</groupId>
+				<artifactId>swagger-annotations</artifactId>
+				<version>${swagger-annotations.version}</version>
+			</dependency>
+
 		</dependencies>
 	</dependencyManagement>
 
@@ -347,10 +297,8 @@
 		<module>sugoi-api-model</module>
 		<module>sugoi-api-core</module>
 		<module>sugoi-api-rest-services</module>
-		<module>sugoi-api-rest-old-services</module>
 		<module>sugoi-api-rest-commons-services</module>
 		<module>sugoi-api-event-webhook</module>
-		<module>sugoi-api-converter</module>
 		<module>sugoi-api-distribution</module>
 		<module>sugoi-api-file-config-provider</module>
 		<module>sugoi-api-file-store-provider</module>

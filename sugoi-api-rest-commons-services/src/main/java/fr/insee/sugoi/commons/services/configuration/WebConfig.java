@@ -11,28 +11,16 @@
 * See the License for the specific language governing permissions and
 * limitations under the License.
 */
-package fr.insee.sugoi.old.services.model;
+package fr.insee.sugoi.commons.services.configuration;
 
-public class RealmStorage {
-  private String realm;
-  private String userStorage;
+import org.springframework.context.annotation.Bean;
+import org.springframework.context.annotation.Configuration;
+import org.springframework.web.filter.UrlHandlerFilter;
 
-  public RealmStorage(String realmStorage) {
-    String[] res = realmStorage.split("_", 2);
-    this.realm = res[0];
-    this.userStorage = res[1];
-  }
-
-  public RealmStorage(String realm, String storage) {
-    this.realm = realm;
-    this.userStorage = storage;
-  }
-
-  public String getRealm() {
-    return realm;
-  }
-
-  public String getUserStorage() {
-    return userStorage;
+@Configuration
+public class WebConfig {
+  @Bean
+  UrlHandlerFilter trailingSlashHandlerFilter() {
+    return UrlHandlerFilter.trailingSlashHandler("/**").wrapRequest().build();
   }
 }

@@ -16,10 +16,10 @@ jobs:
       pull-requests: write
     steps:
       - name: Set up JDK 25
-        uses: actions/setup-java@v5
+        uses: actions/setup-java@v6
         with:
+          distribution: temurin
           java-version: "25"
-
       - name: Prepare
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
@@ -34,7 +34,7 @@ jobs:
           git checkout -b release-$VERSION
           mvn -B versions:set -DnewVersion=$VERSION  -DgenerateBackupPoms=false
           echo -e "# $VERSION \n\n" >> changelog.tmp
-          git log --pretty=format:"- %s" `git tag --sort=-committerdate | head -1`...@ | grep -v [REL] >> changelog.tmp
+          git log --pretty=format:"- %s" `git tag --sort=-committerdate | head -1`...@ | grep -vF [REL] >> changelog.tmp
           echo -e "\n\n" >> changelog.tmp
           cat CHANGELOG.md >> changelog.tmp
           mv changelog.tmp CHANGELOG.md
@@ -50,14 +50,15 @@ jobs:
     needs: pre-release
     steps:
       - name: Clone Deployments repo
-        uses: actions/checkout@v2
+        uses: actions/checkout@v7
         with:
           repository: ${{github.repository}}
           ref: release-${{ github.event.inputs.version }}
 
       - name: Set up JDK 25
-        uses: actions/setup-java@v5
+        uses: actions/setup-java@v6
         with:
+          distribution: temurin
           java-version: "25"
 
       - name: Build with Maven
@@ -85,7 +86,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Set up JDK 25
-        uses: actions/setup-java@v5
+        uses: actions/setup-java@v6
         with:
           distribution: temurin
           java-version: "25"
